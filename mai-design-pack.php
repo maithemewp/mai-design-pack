@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Pro Plugin
  * Plugin URI:      https://bizbudding.com/mai-theme-pro/
  * Description:     Unlimited access to all Mai Plugins, and more. Requires Mai Theme v2.
- * Version:         1.2.5
+ * Version:         1.2.6
  * Requires PHP:    8.1
  *
  * Author:          BizBudding
@@ -92,7 +92,7 @@ final class Mai_Design_Pack {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_DESIGN_PACK_VERSION' ) ) {
-			define( 'MAI_DESIGN_PACK_VERSION', '1.2.5' );
+			define( 'MAI_DESIGN_PACK_VERSION', '1.2.6' );
 		}
 
 		// Plugin Folder Path.
