@@ -1,0 +1,25 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant MAI_DESIGN_PACK_INCLUDES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-design-pack.php
+
+		-
+			message: '#^Constant MAI_DESIGN_PACK_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-design-pack.php
+
+		-
+			message: '#^Constant MAI_DESIGN_PACK_PLUGIN_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-design-pack.php
+
+		-
+			message: '#^Static property Mai_Design_Pack\:\:\$instance \(Mai_Design_Pack\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-design-pack.php
