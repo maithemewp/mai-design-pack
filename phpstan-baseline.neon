@@ -19,6 +19,12 @@ parameters:
 			path: mai-design-pack.php
 
 		-
+			message: '#^Parameter \#1 \$text of function __ expects literal\-string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: mai-design-pack.php
+
+		-
 			message: '#^Static property Mai_Design_Pack\:\:\$instance \(Mai_Design_Pack\) in isset\(\) is not nullable\.$#'
 			identifier: isset.property
 			count: 1
