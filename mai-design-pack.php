@@ -6,6 +6,7 @@
  * Description:     Unlimited access to all Mai Plugins, and more. Requires Mai Theme v2.
  * Version:         1.2.6
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
